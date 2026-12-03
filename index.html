@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<!-- La misma política de seguridad que web/_headers, para los alojamientos que no admiten cabeceras propias. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Revisión del diario por familias</title>
+<link rel="stylesheet" href="evaluacion.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="brand">Diario de irritabilidad por horas</span>
+  <span class="sub">Revisión por familias con experiencia</span>
+</div></header>
+
+<main class="wrap">
+  <h1>Su opinión sobre el diario</h1>
+
+  <section class="card" aria-labelledby="t-para">
+    <h2 id="t-para">Para qué es esta página</h2>
+    <p>Le pedimos que pruebe el diario y nos diga, como familia con experiencia, qué le sirve, qué le sobra y qué cambiaría. Lo que nos cuente se usará para mejorarlo antes de ofrecerlo a otras familias.</p>
+    <p>El diario es una aplicación para apuntar por horas la irritabilidad, el dolor y las crisis de un niño o una niña con una enfermedad neurológica grave, y enseñárselo después a su equipo. Es un borrador en revisión: todavía no se ha usado con ninguna familia y puede cambiar.</p>
+    <p>No hay respuestas correctas, y las pegas son lo que más nos ayuda. Puede dejar preguntas en blanco y contestar con frases cortas.</p>
+  </section>
+
+  <section class="card" aria-labelledby="t-antes">
+    <h2 id="t-antes">Antes de empezar</h2>
+    <ol>
+      <li>Abra el diario en su móvil: <a href="https://diario-irritabilidad.pages.dev/" target="_blank" rel="noopener noreferrer">diario-irritabilidad.pages.dev</a>.</li>
+      <li>Pruébelo como lo usaría en casa, el tiempo que usted quiera. Apunte varias horas en irritabilidad y, si le parece, también en dolor y en crisis. Puede usar datos inventados.</li>
+      <li>Abra la pestaña Informes, pulse «Descargar PDF» y mire el informe.</li>
+      <li>Conteste después a las preguntas de esta página.</li>
+    </ol>
+    <p>Lo que apunte en el diario se queda en su móvil: el diario no lo envía a ningún sitio.</p>
+    <p class="aviso"><strong>No escriba aquí el nombre, la edad ni el diagnóstico de su hijo o hija.</strong> Tampoco copie datos reales de sus informes.</p>
+  </section>
+
+  <section class="card" aria-labelledby="t-donde">
+    <h2 id="t-donde">Dónde van sus respuestas</h2>
+    <p>Mientras escribe, sus respuestas se guardan solo en este dispositivo, para que pueda contestar en varios ratos. Al pulsar «Enviar respuestas» se envían a una hoja de cálculo privada de Google, en la cuenta del autor del diario. Solo las verá el equipo que prepara el diario.</p>
+    <p>Sus respuestas se guardan con un código de familia, sin su nombre. Para ordenar los comentarios de todas las familias se usará un asistente de inteligencia artificial, al que no se le dan nombres.</p>
+    <p id="acceso" class="estado" role="status"></p>
+  </section>
+
+  <form id="form" novalidate>
+    <div id="bloques"></div>
+
+    <section class="card" aria-labelledby="t-permiso">
+      <h2 id="t-permiso">Su permiso</h2>
+      <p>Responda sí o no a cada frase. Puede decir que no a cualquiera de ellas y seguir participando.</p>
+      <div id="permisos"></div>
+    </section>
+
+    <section class="card envio" aria-labelledby="t-envio">
+      <h2 id="t-envio">Enviar</h2>
+      <p id="guardado" class="estado" role="status"></p>
+      <p id="msg" class="msg" role="alert"></p>
+      <button type="submit" id="enviar" class="boton">Enviar respuestas</button>
+      <p class="nota">Si quiere cambiar algo después de enviar, vuelva a esta página, corrija y envíe otra vez: se tendrá en cuenta el último envío.</p>
+    </section>
+  </form>
+
+  <section class="card hecho" id="hecho" hidden aria-labelledby="t-hecho" tabindex="-1">
+    <h2 id="t-hecho">Respuestas enviadas</h2>
+    <p id="hecho-txt"></p>
+    <p>Gracias por su tiempo.</p>
+    <button type="button" id="cambiar" class="boton sec">Cambiar mis respuestas</button>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>Borrador en revisión. Esta página solo recoge opiniones sobre el diario: no es un servicio de atención sanitaria.</p>
+  <p>© 2026 Álvaro Navarro Mingorance, CC BY-NC 4.0</p>
+</div></footer>
+
+<script src="config.js"></script>
+<script src="evaluacion.js"></script>
+</body>
+</html>
